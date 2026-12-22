@@ -1,5 +1,7 @@
 # Who should we call first? Predicting response to a bank marketing campaign
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/florencia-delgado/bank-marketing-response-prediction/blob/main/bank_marketing_response_prediction.ipynb)
+
 **Question:** Can we rank bank customers by their probability of subscribing to a term deposit *before* calling them, so the marketing team contacts the most promising customers first?
 
 ## Data
@@ -36,7 +38,7 @@ pip install -r requirements.txt
 jupyter notebook bank_marketing_response_prediction.ipynb
 ```
 
-Run all cells; data downloads automatically and charts are written to `charts/`.
+In Google Colab, open the badge above and run all cells (no install needed). Locally: run all cells; data downloads automatically and charts are written to `charts/`.
 
 ## Limitations
 
